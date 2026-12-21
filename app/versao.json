@@ -1,8 +1,8 @@
 {
- "versao": "0.8.1",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.8.1.exe",
- "sha256": "414acccc17b4fe8be24526e3c72562a1c7f18938553bde2e6b8d2f557ea479d5",
- "tamanho": 58748659,
- "notas": "Replay com controles e detalhes corrigidos: a janela Replay tem pausar, voltar e adiantar 10 s e uma barra para pular (espaço, ← e →). O botão Abrir replay... fica no título do histórico. Os detalhes da partida voltaram a ser medidos e o replay não para mais nos 2 minutos (quem joga como 1P precisa da 0.8.1 para a partida ficar inteira).",
- "assinatura": "f93380b6e33fa86a63a032a0dc093fcd83eda219beff368fdfb4ee7a436063b5cf594097988220be9e7ebc6d6b545070b155e64ae3fdcca41491282c515a9602"
+ "versao": "0.8.2",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.8.2.exe",
+ "sha256": "343cdfec2e35ea2f488798b64d36a6f5b6b9ebe003623381538a724c625222b9",
+ "tamanho": 58967365,
+ "notas": "+ Detalhes em uma tabela só, com uma coluna para cada jogador e botões para passar de partida (e de luta). Mostra cada item que o jogador jogou com □ (shuriken comum, kunai explosiva, selos...) e conta melhor o dano dos itens (a explosão e a fumaça depois do arremesso). Ícone novo. A lista de itens sai quando quem joga e quem está com a sala estão na 0.8.2.",
+ "assinatura": "7a1c5c7e8a4a8c6b8f66cd7438914f8c52123744e3def6c8a95b4d79c7a7c99bccbcfb0bb790e558552217f2ede81f8c994bedae98c4d8ead5fc03a8af7ae001"
 }
