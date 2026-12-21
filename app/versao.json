@@ -1,8 +1,8 @@
 {
- "versao": "0.6.1",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.6.1.exe",
- "sha256": "73506081c647b44315ba737a0978797a74f3ca799deb33873b50b9640fb16b1b",
- "tamanho": 58626909,
- "notas": "Correções: o histórico agora registra a foto do personagem de cada luta, e preparar o jogo não toca mais o som do jogo acelerado. Todos da sala precisam da 0.6.1.",
- "assinatura": "752d1b175660cc04ccc0181162040cfaf1b3d186788b6d633270191ac114c7d6a57e279b080d12547724df89800e43f017bfbb077e169e7abe43a1b54fc3180b"
+ "versao": "0.7.0",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.7.0.exe",
+ "sha256": "3b762d43d481f234abfa44760298d950327854c3001a0435ddb6931c63187fc6",
+ "tamanho": 58693005,
+ "notas": "Konoha Arena: visual novo (grafite e laranja, capítulos no topo) e as telas Personagens, Itens e Patch Notes. Os retratos dos personagens são baixados sozinhos; preparar o jogo ficou mais rápido. Todos da sala precisam da 0.7.0.",
+ "assinatura": "55dfab29d5a0f996959ce79a599a2ae4070d36b34010271b761b6caaf3a9ed34233a9c1b39ca8eb1c00f0b2ec3b2a126f4f33097e5a8226f206f60118e2c560c"
 }
