@@ -1,0 +1,7 @@
+{
+ "versao": "0.4.0",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.4.0.exe",
+ "sha256": "73b369351b6284e4d10eddc69367c44034d5712e4d45c44c3fd1cccb1c8717a0",
+ "tamanho": 46626206,
+ "notas": "Espectador vê todas as partidas; todos mexem na sala e ela continua aberta se quem criou sair; BIOS única achada sozinha; controle configurado sozinho; barra do preparo com porcentagem; aviso de versão nova."
+}
