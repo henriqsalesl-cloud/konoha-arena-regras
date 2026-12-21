@@ -1,7 +1,7 @@
 {
- "versao": "0.4.1",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.4.1.exe",
- "sha256": "0d4bd81e8c35ca1e234f0f93d8b30220fb454c7ed015c2a716c9959590559920",
- "tamanho": 46624950,
- "notas": "As regras do Lab vêm só da cópia pública; o estado do Lab feito com outra BIOS é refeito sozinho (evita dessincronizar)."
+ "versao": "0.4.2",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.4.2.exe",
+ "sha256": "6fa55862dc3bfe46dfe1b777458ae2fa1db27f1fb32fbab30ee27acedda1fb71",
+ "tamanho": 46663088,
+ "notas": "A janela do jogo agora é da Sala Naruto: título, ícone e a marca embaixo do jogo."
 }
