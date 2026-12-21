@@ -1,8 +1,8 @@
 {
- "versao": "0.8.0",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.8.0.exe",
- "sha256": "2abfe86066389bf9f080f796821b81231e019b52247fdab152f385837a9baa91",
- "tamanho": 58734649,
- "notas": "Replays e + Detalhes: o replay de cada partida fica no histórico de todos da sala, com os botões Assistir replay e Baixar replay. O botão + Detalhes mostra, por jogador, a vida perdida (e por qual fonte), o chakra gasto, os itens usados e os combos inteiros acertados. Todos da sala precisam da 0.8.0.",
- "assinatura": "f6a11513e1c96af3fdb1d43ed2105993b626a3494e4d0c0bc4107b1aba8a4e60d7200e15f76c03e6a058329af6c178bd7caf262eaa2846d8514492e6ecdcdd0d"
+ "versao": "0.8.1",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.8.1.exe",
+ "sha256": "414acccc17b4fe8be24526e3c72562a1c7f18938553bde2e6b8d2f557ea479d5",
+ "tamanho": 58748659,
+ "notas": "Replay com controles e detalhes corrigidos: a janela Replay tem pausar, voltar e adiantar 10 s e uma barra para pular (espaço, ← e →). O botão Abrir replay... fica no título do histórico. Os detalhes da partida voltaram a ser medidos e o replay não para mais nos 2 minutos (quem joga como 1P precisa da 0.8.1 para a partida ficar inteira).",
+ "assinatura": "f93380b6e33fa86a63a032a0dc093fcd83eda219beff368fdfb4ee7a436063b5cf594097988220be9e7ebc6d6b545070b155e64ae3fdcca41491282c515a9602"
 }
