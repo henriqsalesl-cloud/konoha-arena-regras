@@ -1,7 +1,8 @@
 {
- "versao": "0.4.2",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.4.2.exe",
- "sha256": "6fa55862dc3bfe46dfe1b777458ae2fa1db27f1fb32fbab30ee27acedda1fb71",
- "tamanho": 46663088,
- "notas": "A janela do jogo agora é da Sala Naruto: título, ícone e a marca embaixo do jogo."
+ "versao": "0.5.0",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.5.0.exe",
+ "sha256": "2e76265477b56394877ecfd4c13edd436ae542b950898dd4a3d59ff76c66da10",
+ "tamanho": 50476138,
+ "notas": "Segurança: tudo entre os PCs vai cifrado e assinado; a regra do Lab é conferida com a cópia pública; o aviso de versão vem assinado. Todos da sala precisam da 0.5.0.",
+ "assinatura": "7a83dea3b000802b45464dbc2db4f6985d75003bffa309ec89030d09e2a95b744e9dc8a973b9992a5f45525021708932143da5ba70819ac213efb6d36b191509"
 }
