@@ -1,7 +1,7 @@
 {
- "versao": "0.4.0",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.4.0.exe",
- "sha256": "73b369351b6284e4d10eddc69367c44034d5712e4d45c44c3fd1cccb1c8717a0",
- "tamanho": 46626206,
- "notas": "Espectador vê todas as partidas; todos mexem na sala e ela continua aberta se quem criou sair; BIOS única achada sozinha; controle configurado sozinho; barra do preparo com porcentagem; aviso de versão nova."
+ "versao": "0.4.1",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.4.1.exe",
+ "sha256": "0d4bd81e8c35ca1e234f0f93d8b30220fb454c7ed015c2a716c9959590559920",
+ "tamanho": 46624950,
+ "notas": "As regras do Lab vêm só da cópia pública; o estado do Lab feito com outra BIOS é refeito sozinho (evita dessincronizar)."
 }
