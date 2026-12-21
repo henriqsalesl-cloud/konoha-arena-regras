@@ -1,8 +1,8 @@
 {
- "versao": "0.7.1",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.7.1.exe",
- "sha256": "2a079f7f243784bb79bdfd11e214e00eb188bdd1461087729fa0fc5218de26ee",
- "tamanho": 58697658,
- "notas": "Correção: o aplicativo travava ao abrir quando o mouse ficava em cima do topo (capítulos e abas). Também abre mais rápido. Todos da sala precisam da 0.7.1.",
- "assinatura": "faf4cc7c6b17e7d38558d792b774641791b77c24193aeb0fb1a19d9c96e31b4944c434002ac9263f8b44f85e441a83007d8f82dbeefbfc1d944df47abcfdf70e"
+ "versao": "0.8.0",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.8.0.exe",
+ "sha256": "2abfe86066389bf9f080f796821b81231e019b52247fdab152f385837a9baa91",
+ "tamanho": 58734649,
+ "notas": "Replays e + Detalhes: o replay de cada partida fica no histórico de todos da sala, com os botões Assistir replay e Baixar replay. O botão + Detalhes mostra, por jogador, a vida perdida (e por qual fonte), o chakra gasto, os itens usados e os combos inteiros acertados. Todos da sala precisam da 0.8.0.",
+ "assinatura": "f6a11513e1c96af3fdb1d43ed2105993b626a3494e4d0c0bc4107b1aba8a4e60d7200e15f76c03e6a058329af6c178bd7caf262eaa2846d8514492e6ecdcdd0d"
 }
