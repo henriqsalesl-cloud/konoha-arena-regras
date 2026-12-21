@@ -1,8 +1,8 @@
 {
- "versao": "0.7.0",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.7.0.exe",
- "sha256": "3b762d43d481f234abfa44760298d950327854c3001a0435ddb6931c63187fc6",
- "tamanho": 58693005,
- "notas": "Konoha Arena: visual novo (grafite e laranja, capítulos no topo) e as telas Personagens, Itens e Patch Notes. Os retratos dos personagens são baixados sozinhos; preparar o jogo ficou mais rápido. Todos da sala precisam da 0.7.0.",
- "assinatura": "55dfab29d5a0f996959ce79a599a2ae4070d36b34010271b761b6caaf3a9ed34233a9c1b39ca8eb1c00f0b2ec3b2a126f4f33097e5a8226f206f60118e2c560c"
+ "versao": "0.7.1",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.7.1.exe",
+ "sha256": "2a079f7f243784bb79bdfd11e214e00eb188bdd1461087729fa0fc5218de26ee",
+ "tamanho": 58697658,
+ "notas": "Correção: o aplicativo travava ao abrir quando o mouse ficava em cima do topo (capítulos e abas). Também abre mais rápido. Todos da sala precisam da 0.7.1.",
+ "assinatura": "faf4cc7c6b17e7d38558d792b774641791b77c24193aeb0fb1a19d9c96e31b4944c434002ac9263f8b44f85e441a83007d8f82dbeefbfc1d944df47abcfdf70e"
 }
