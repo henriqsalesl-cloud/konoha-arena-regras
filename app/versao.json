@@ -1,8 +1,8 @@
 {
- "versao": "0.8.2",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.8.2.exe",
- "sha256": "343cdfec2e35ea2f488798b64d36a6f5b6b9ebe003623381538a724c625222b9",
- "tamanho": 58967365,
- "notas": "+ Detalhes em uma tabela só, com uma coluna para cada jogador e botões para passar de partida (e de luta). Mostra cada item que o jogador jogou com □ (shuriken comum, kunai explosiva, selos...) e conta melhor o dano dos itens (a explosão e a fumaça depois do arremesso). Ícone novo. A lista de itens sai quando quem joga e quem está com a sala estão na 0.8.2.",
- "assinatura": "7a1c5c7e8a4a8c6b8f66cd7438914f8c52123744e3def6c8a95b4d79c7a7c99bccbcfb0bb790e558552217f2ede81f8c994bedae98c4d8ead5fc03a8af7ae001"
+ "versao": "0.9.0",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.9.0.exe",
+ "sha256": "266feb6c69db788e44e7004c6c9d28812b0266756743d5d4528fbc79b09fb083",
+ "tamanho": 78360851,
+ "notas": "Novo: \"Gravar vídeo\" no histórico transforma o replay num vídeo MP4 com som, para avançar e voltar na hora, ver em 2x, mandar a alguém ou subir no YouTube (a gravação leva o tempo da partida, com a janela do jogo atrás das outras e sem som nas caixas). O ícone novo também aparece na barra de tarefas.",
+ "assinatura": "f5bfb0ded6f918f26bc5212c437af829176a72db58734347f9e1a81515ebc2e1e5722d3df85faeaa9431bb04c0bfe9799c20da845f47144d0b485ac2ad9a640a"
 }
