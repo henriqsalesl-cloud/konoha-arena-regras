@@ -1,8 +1,8 @@
 {
- "versao": "0.10.0",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.10.0.exe",
- "sha256": "6076a88ccb6fbbd1e1db8f844cb32071d53f69fe685d0c1e403de1c4798c4ccb",
- "tamanho": 78408636,
- "notas": "Novo: modo Treino (o jogo abre direto no treino) e Versus (dois jogadores no mesmo PC, com histórico e + Detalhes). O preparo e os controles foram para Configurações (F7), com tamanho da tela, tela cheia, monitor, filtro e volume. Corrigido: preparar o jogo falhava em quem instalou a 0.9.0 do zero, e dois convidados não conseguiam jogar entre si.",
- "assinatura": "fc501dde10ec5e6c74b1f2269f9fbb28241fac62d363621bc7532f17b23f9b9714eb21a65fc8a2ee722ce2566bf8f804befec7cb6c23a0af363cdc70f603df01"
+ "versao": "0.10.1",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.10.1.exe",
+ "sha256": "34e234cf82e2bc72038ece41a01846368c0954d6195b6c43af42fb4302d34722",
+ "tamanho": 78412458,
+ "notas": "A tela Treino agora traduz as 17 opções do treino do jogo (as suas e as do adversário), com o que cada valor faz. Nova caixa \"O adversário não chama o apoio\": desmarque para escolher isso no menu do jogo. Corrigido: em janelas menores, Configurações ficava em cima de Patch Notes no topo.",
+ "assinatura": "37b7f04ae2d0af9fe3a738a2b55f67543886ddd876b7f212fde20521fc0386709191e830429ff5432ccaf12531f79684aeeee89b11de29a9c114e8b82274cd02"
 }
