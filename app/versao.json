@@ -1,8 +1,8 @@
 {
- "versao": "0.10.1",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.10.1.exe",
- "sha256": "34e234cf82e2bc72038ece41a01846368c0954d6195b6c43af42fb4302d34722",
- "tamanho": 78412458,
- "notas": "A tela Treino agora traduz as 17 opções do treino do jogo (as suas e as do adversário), com o que cada valor faz. Nova caixa \"O adversário não chama o apoio\": desmarque para escolher isso no menu do jogo. Corrigido: em janelas menores, Configurações ficava em cima de Patch Notes no topo.",
- "assinatura": "37b7f04ae2d0af9fe3a738a2b55f67543886ddd876b7f212fde20521fc0386709191e830429ff5432ccaf12531f79684aeeee89b11de29a9c114e8b82274cd02"
+ "versao": "0.10.2",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.10.2.exe",
+ "sha256": "3e4e58ec73f6c90584d54772eaa33b433d036ee569250da644c8a8c1eb807e62",
+ "tamanho": 78416597,
+ "notas": "Menos quedas de quadros no online: o Atraso agora é Automático. O aplicativo mede o ping entre os dois jogadores e escolhe o menor atraso que evita os trancos do rollback, o mesmo para os dois. A sala mostra o ping e o atraso antes de começar. Quem preferir ainda pode escolher o número à mão.",
+ "assinatura": "14ea43ebe5bd415fb05319a4385a65030be5cb145ed922199b57cb7daa26e5da2eb1e1844d59481959842350438cf5947714db2f633e17fc37c1d0ae1e020509"
 }
