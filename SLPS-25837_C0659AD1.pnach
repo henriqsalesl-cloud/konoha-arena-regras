@@ -14505,6 +14505,94 @@ patch=1,EE,2072E848,extended,0C03A4A7
 // Hiruko (SCH) DEF 1000 (1) -> 600 (0.6); EE 0x00540460; A/B pendente.
 patch=1,EE,00540460,word,3F19999A
 
+// --- Carga de Chakra igual para todos ---
+// Carga de Chakra igual para todos: 1,0 (o 1000 do site). Vale ao carregar (0x00228090) e no que cada bolinha recupera (0x00236B40).
+// Só as fichas que eram diferentes de 1,0; float32 em record+0xD8.
+// Anko (ANK) 0.95 -> 1
+patch=1,EE,004A1158,word,3F800000
+// Puppet Chiyo (CHY) 1.1 -> 1
+patch=1,EE,004F6C88,word,3F800000
+// Chiyo (CYB) 1.15 -> 1
+patch=1,EE,00547648,word,3F800000
+// Yondaime (FOU) 1.5 -> 1
+patch=1,EE,004878A8,word,3F800000
+// PTS Gaara (GAR) 0.9 -> 1
+patch=1,EE,0041DAB8,word,3F800000
+// Gaara PTS (Transformado) (GAV) 0.9 -> 1
+patch=1,EE,004B7228,word,3F800000
+// TS Gaara (GAW) 0.9 -> 1
+patch=1,EE,004E5D08,word,3F800000
+// Sandaime (HKG) 0.9 -> 1
+patch=1,EE,00468208,word,3F800000
+// PTS Hanabi (HNB) 1.1 -> 1
+patch=1,EE,004916E8,word,3F800000
+// PTS Hinata (HNT) 1.1 -> 1
+patch=1,EE,0043D0D8,word,3F800000
+// TS Hinata (HNW) 1.1 -> 1
+patch=1,EE,00558D48,word,3F800000
+// Jiroubou (JRB) 0.85 -> 1
+patch=1,EE,0046D218,word,3F800000
+// Jirobo (Transformado) (JRV) 1.2 -> 1
+patch=1,EE,004C15D8,word,3F800000
+// Jiraya (JRW) 1.15 -> 1
+patch=1,EE,0056A068,word,3F800000
+// Kabuto (KBW) 1.15 -> 1
+patch=1,EE,0058AC28,word,3F800000
+// PTS Kankurou (KNK) 0.9 -> 1
+patch=1,EE,0045CFE8,word,3F800000
+// TS Kankurou (KNW) 0.9 -> 1
+patch=1,EE,004EB3A8,word,3F800000
+// PTS Naruto (NRT) 1.2 -> 1
+patch=1,EE,0040DC48,word,3F800000
+// Naruto PTS (Transformado) (NRV) 1.5 -> 1
+patch=1,EE,004A6978,word,3F800000
+// TS Naruto (NRW) 1.2 -> 1
+patch=1,EE,004DAE58,word,3F800000
+// Naruto TS (Transformado) (NWV) 1.5 -> 1
+patch=1,EE,00535E28,word,3F800000
+// Orochimaru (ORW) 0.8 -> 1
+patch=1,EE,00585878,word,3F800000
+// PTS Rock Lee (ROC) 0.8 -> 1
+patch=1,EE,00418A68,word,3F800000
+// PTS Rock Lee (LVL 2) (ROV) 1.1 -> 1
+patch=1,EE,004B21E8,word,3F800000
+// TS Rock Lee (ROW) 0.8 -> 1
+patch=1,EE,00514168,word,3F800000
+// Hiruko (SCH) 0.8 -> 1
+patch=1,EE,00540478,word,3F800000
+// Sasori (SCO) 1.2 -> 1
+patch=1,EE,004FC308,word,3F800000
+// Sasori Mestre de Marionetes (Transformado) (SCV) 1.2 -> 1
+patch=1,EE,0053B708,word,3F800000
+// Nidaime (SEC) 1.1 -> 1
+patch=1,EE,0049B9D8,word,3F800000
+// Sakon/Ukon (SKN) 0.95 -> 1
+patch=1,EE,0047C5B8,word,3F800000
+// PTS Sakura (SKR) 1.1 -> 1
+patch=1,EE,0042DAB8,word,3F800000
+// TS Sakura (SKW) 1.1 -> 1
+patch=1,EE,004E0288,word,3F800000
+// Sasuke PTS (Transformado) (SSV) 0.9 -> 1
+patch=1,EE,004AC4B8,word,3F800000
+// Shizune (SZW) 1.15 -> 1
+patch=1,EE,00575368,word,3F800000
+// PTS Temari (TMR) 0.9 -> 1
+patch=1,EE,00462988,word,3F800000
+// TS Temari (TMW) 0.9 -> 1
+patch=1,EE,004F0A78,word,3F800000
+// Tsunade (TNW) 1.15 -> 1
+patch=1,EE,0056F8B8,word,3F800000
+// PTS Chouji (LVL 2) (TOV) 0.9 -> 1
+patch=1,EE,004BC608,word,3F800000
+// PTS Chouji (TYO) 0.85 -> 1
+patch=1,EE,00447578,word,3F800000
+// Tayuya (LVL 2) (TYV) 0.9 -> 1
+patch=1,EE,004CA948,word,3F800000
+// TS Chouji (TYW) 0.85 -> 1
+patch=1,EE,0055F0F8,word,3F800000
+// Tayuya (TYY) 1.1 -> 1
+patch=1,EE,00476C48,word,3F800000
+
 // --- Item do Hiruko ---
 // Hiruko, item 76: campo +0xCC float32; 2,0 -> 1,0.
 patch=1,EE,0054046C,word,3F800000
