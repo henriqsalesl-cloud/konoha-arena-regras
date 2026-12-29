@@ -15786,6 +15786,43 @@ patch=1,EE,20220710,extended,0C03A6E2
 patch=1,EE,20221020,extended,0C03A6E2
 patch=1,EE,202D9FF8,extended,00000000
 
+// --- Jutsus de cena sem esferas de Chakra no fim ---
+patch=1,EE,200EA200,extended,3C0C0023
+patch=1,EE,200EA204,extended,358C10F0
+patch=1,EE,200EA208,extended,10000003
+patch=1,EE,200EA20C,extended,00000000
+patch=1,EE,200EA210,extended,3C0C0023
+patch=1,EE,200EA214,extended,358C6E10
+patch=1,EE,200EA218,extended,8C880E54
+patch=1,EE,200EA21C,extended,3C09008D
+patch=1,EE,200EA220,extended,3529B2A0
+patch=1,EE,200EA224,extended,15090012
+patch=1,EE,200EA228,extended,00000000
+patch=1,EE,200EA22C,extended,8D0A0014
+patch=1,EE,200EA230,extended,3C0B0208
+patch=1,EE,200EA234,extended,014B5024
+patch=1,EE,200EA238,extended,1540000B
+patch=1,EE,200EA23C,extended,8C890E58
+patch=1,EE,200EA240,extended,1120000B
+patch=1,EE,200EA244,extended,00000000
+patch=1,EE,200EA248,extended,8D290068
+patch=1,EE,200EA24C,extended,340A000A
+patch=1,EE,200EA250,extended,152A0007
+patch=1,EE,200EA254,extended,8D0A0010
+patch=1,EE,200EA258,extended,3C0B0004
+patch=1,EE,200EA25C,extended,014B5024
+patch=1,EE,200EA260,extended,11400003
+patch=1,EE,200EA264,extended,00000000
+patch=1,EE,200EA268,extended,03E00008
+patch=1,EE,200EA26C,extended,00001021
+patch=1,EE,200EA270,extended,01800008
+patch=1,EE,200EA274,extended,00000000
+patch=1,EE,20233B84,extended,0C03A880
+patch=1,EE,20233BDC,extended,0C03A884
+patch=1,EE,E0020005,extended,00798D3C
+patch=1,EE,E0011040,extended,00798D3E
+patch=1,EE,20798D3C,extended,00000000
+
 // --- Ajustes golpe a golpe do elenco ---
 patch=1,EE,E0020203,extended,005956E4
 patch=1,EE,E0010028,extended,005956E6
