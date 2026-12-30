@@ -1,8 +1,8 @@
 {
- "versao": "0.11.0",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.11.0.exe",
- "sha256": "2410ac30121c517d1927ca4c09056de4f53c8f07e46568e324eb67233bbe8741",
- "tamanho": 78553431,
- "notas": "Corrige a partida que ficava buscando o patch e a tela preta em \"iniciando como P1/P2\": o jogo só abre quando os dois PCs estão prontos e, se não abrir, o chat diz o motivo e a sala tenta mais uma vez. A aba Personagens mostra o que mudou em cada um (antes e agora). Novo botão \"Gerar o arquivo\" em Configurações, para mandar quando algo der errado. Os dois jogadores precisam desta versão.",
- "assinatura": "f5aeac82b1037d14aef1a4d66855958ab6d22d5b4bf0ac5828275a7a528cbf29958986869a689ed44e4f8a2abbf26c32d191d01e9ae8fe6466f746c6328a0500"
+ "versao": "0.11.1",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.11.1.exe",
+ "sha256": "22f2ca1bb43cde55b4db537b40bc8296df9e2f955ad70cfbae95ca54a3bc119a",
+ "tamanho": 78566529,
+ "notas": "A tela Itens agora tem as imagens e os textos do site da equipe: o que cada item faz, a duração em segundos e o dano, já com a regra do Lab. Em laranja, o que mudou em relação ao jogo original. Quando o site mudar, a tela muda junto. Os dois jogadores precisam desta versão.",
+ "assinatura": "2a9ec02c8af49708e547c7aa3d390f3c8556779393b020614d1a47aa46546fc8ee783070c6c2f20e850fbfdf802faa92e14ef48caaee03a90fbd8cf2bb750b0a"
 }
