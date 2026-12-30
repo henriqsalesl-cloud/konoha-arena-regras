@@ -1,8 +1,8 @@
 {
- "versao": "0.10.2",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.10.2.exe",
- "sha256": "3e4e58ec73f6c90584d54772eaa33b433d036ee569250da644c8a8c1eb807e62",
- "tamanho": 78416597,
- "notas": "Menos quedas de quadros no online: o Atraso agora é Automático. O aplicativo mede o ping entre os dois jogadores e escolhe o menor atraso que evita os trancos do rollback, o mesmo para os dois. A sala mostra o ping e o atraso antes de começar. Quem preferir ainda pode escolher o número à mão.",
- "assinatura": "14ea43ebe5bd415fb05319a4385a65030be5cb145ed922199b57cb7daa26e5da2eb1e1844d59481959842350438cf5947714db2f633e17fc37c1d0ae1e020509"
+ "versao": "0.11.0",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.11.0.exe",
+ "sha256": "2410ac30121c517d1927ca4c09056de4f53c8f07e46568e324eb67233bbe8741",
+ "tamanho": 78553431,
+ "notas": "Corrige a partida que ficava buscando o patch e a tela preta em \"iniciando como P1/P2\": o jogo só abre quando os dois PCs estão prontos e, se não abrir, o chat diz o motivo e a sala tenta mais uma vez. A aba Personagens mostra o que mudou em cada um (antes e agora). Novo botão \"Gerar o arquivo\" em Configurações, para mandar quando algo der errado. Os dois jogadores precisam desta versão.",
+ "assinatura": "f5aeac82b1037d14aef1a4d66855958ab6d22d5b4bf0ac5828275a7a528cbf29958986869a689ed44e4f8a2abbf26c32d191d01e9ae8fe6466f746c6328a0500"
 }
