@@ -1,8 +1,8 @@
 {
- "versao": "0.12.0",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.12.0.exe",
- "sha256": "5060d2f1b22f6edd128d3f4a92c82fc5574cf08e5e2dbd0ba03ecbbbeef1b2a5",
- "tamanho": 81748328,
- "notas": "Agora você pode ajudar no balanceamento: se aceitar, as suas partidas online vão para o servidor da equipe (seu nick, personagens, vencedor, números das lutas e replay), para montar a tier list. O aplicativo pergunta na primeira abertura, e nada é enviado sem o seu sim. Dá para mudar de ideia ou tirar o seu nick em Configurações > Balanceamento. Os dois jogadores precisam desta versão.",
- "assinatura": "b23a6484f67b67b3dda70f404554bfd9c72d3811960c9236dc25004b5fd2c23fad5dde63bba735abc31b88125ed8af53c6b11590aec78249f45497784b81a80a"
+ "versao": "0.13.0",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.13.0.exe",
+ "sha256": "4ac0c6101e899b46ef3ce4d4b67973625c2fbbd2a0a355dbcab7d6bcbaf351e4",
+ "tamanho": 81775771,
+ "notas": "Nova tela Partidas (F8): o histórico das partidas online de todos os jogadores, com o botão Assistir, que abre o replay no jogo, e as estatísticas dos personagens que mais venceram. Atenção: a partir desta versão, toda partida online fica registrada no servidor com o nick dos dois jogadores e o replay, e qualquer pessoa pode ver. O aplicativo não pergunta mais. Dá para tirar o seu nick das partidas já enviadas em Configurações > Registro. Os dois jogadores precisam desta versão.",
+ "assinatura": "ea84c2610a6d4b5aca570343c6b48774eec9f96165fc9b11de3bbc6307f6ba24de3a5e25b6301a60d9d3920c5bd75485e80e81d755e6a0db1c68d775be1d410c"
 }
