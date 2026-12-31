@@ -1,6 +1,6 @@
 {
- "commit": "b4bed27f367446a9ef1b61f97d0d1e82ab92a1c6",
- "data": "2026-12-30T06:04:34-03:00",
- "sha256": "302b49f5e7d65b60cbcbe20bc1b80c18a13aacb81dfd675a432b2ce76207ef11",
+ "commit": "12dc24ddeed9f52a2b8bc4ce02918accc95d0af2",
+ "data": "2026-12-30T21:35:22-03:00",
+ "sha256": "58610cefc40ea2f6abbc74d2d5097c8d880914aa63cc46f98c74438dc33e8390",
  "caminho": "tools/simulador/regras_experimentais/regra_geral/SLPS-25837_C0659AD1.pnach"
 }
