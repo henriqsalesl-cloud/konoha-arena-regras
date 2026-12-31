@@ -1,8 +1,8 @@
 {
- "versao": "0.11.1",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.11.1.exe",
- "sha256": "22f2ca1bb43cde55b4db537b40bc8296df9e2f955ad70cfbae95ca54a3bc119a",
- "tamanho": 78566529,
- "notas": "A tela Itens agora tem as imagens e os textos do site da equipe: o que cada item faz, a duração em segundos e o dano, já com a regra do Lab. Em laranja, o que mudou em relação ao jogo original. Quando o site mudar, a tela muda junto. Os dois jogadores precisam desta versão.",
- "assinatura": "2a9ec02c8af49708e547c7aa3d390f3c8556779393b020614d1a47aa46546fc8ee783070c6c2f20e850fbfdf802faa92e14ef48caaee03a90fbd8cf2bb750b0a"
+ "versao": "0.11.2",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.11.2.exe",
+ "sha256": "3735a3efcbb41b2f4378981feac43579189aa36f730efe60dacd54e09887581d",
+ "tamanho": 81733790,
+ "notas": "O jogo agora abre também em PCs com processador sem AVX2 (os mais antigos), em que o \"Preparar o jogo\" parava em 0% com o erro 3221225501. O aplicativo escolhe sozinho o emulador certo; num processador antigo o jogo pode ficar mais lento. O registro de erros agora diz qual é o processador. Os dois jogadores precisam desta versão.",
+ "assinatura": "79ef975325367630c381ec4da94be71acf0322e90bb8e72621e3003cd241d8e065ee063da691d1f336007c39e4230ca3cbc8769763357e610ae3c8db540c650c"
 }
