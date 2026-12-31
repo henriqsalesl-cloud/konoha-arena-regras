@@ -1,8 +1,8 @@
 {
- "versao": "0.11.2",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.11.2.exe",
- "sha256": "3735a3efcbb41b2f4378981feac43579189aa36f730efe60dacd54e09887581d",
- "tamanho": 81733790,
- "notas": "O jogo agora abre também em PCs com processador sem AVX2 (os mais antigos), em que o \"Preparar o jogo\" parava em 0% com o erro 3221225501. O aplicativo escolhe sozinho o emulador certo; num processador antigo o jogo pode ficar mais lento. O registro de erros agora diz qual é o processador. Os dois jogadores precisam desta versão.",
- "assinatura": "79ef975325367630c381ec4da94be71acf0322e90bb8e72621e3003cd241d8e065ee063da691d1f336007c39e4230ca3cbc8769763357e610ae3c8db540c650c"
+ "versao": "0.12.0",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.12.0.exe",
+ "sha256": "5060d2f1b22f6edd128d3f4a92c82fc5574cf08e5e2dbd0ba03ecbbbeef1b2a5",
+ "tamanho": 81748328,
+ "notas": "Agora você pode ajudar no balanceamento: se aceitar, as suas partidas online vão para o servidor da equipe (seu nick, personagens, vencedor, números das lutas e replay), para montar a tier list. O aplicativo pergunta na primeira abertura, e nada é enviado sem o seu sim. Dá para mudar de ideia ou tirar o seu nick em Configurações > Balanceamento. Os dois jogadores precisam desta versão.",
+ "assinatura": "b23a6484f67b67b3dda70f404554bfd9c72d3811960c9236dc25004b5fd2c23fad5dde63bba735abc31b88125ed8af53c6b11590aec78249f45497784b81a80a"
 }
