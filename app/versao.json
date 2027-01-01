@@ -1,8 +1,8 @@
 {
- "versao": "0.13.0",
- "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.13.0.exe",
- "sha256": "4ac0c6101e899b46ef3ce4d4b67973625c2fbbd2a0a355dbcab7d6bcbaf351e4",
- "tamanho": 81775771,
- "notas": "Nova tela Partidas (F8): o histórico das partidas online de todos os jogadores, com o botão Assistir, que abre o replay no jogo, e as estatísticas dos personagens que mais venceram. Atenção: a partir desta versão, toda partida online fica registrada no servidor com o nick dos dois jogadores e o replay, e qualquer pessoa pode ver. O aplicativo não pergunta mais. Dá para tirar o seu nick das partidas já enviadas em Configurações > Registro. Os dois jogadores precisam desta versão.",
- "assinatura": "ea84c2610a6d4b5aca570343c6b48774eec9f96165fc9b11de3bbc6307f6ba24de3a5e25b6301a60d9d3920c5bd75485e80e81d755e6a0db1c68d775be1d410c"
+ "versao": "0.14.0",
+ "instalador": "https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.14.0.exe",
+ "sha256": "d50fbae8f54ad8f96930a903b5aa5cd40a6c19b2c91be2d874d9545842d8a69a",
+ "tamanho": 81789679,
+ "notas": "Treino dentro do replay: pause em qualquer momento, escolha \"Jogar como P1\" ou \"Jogar como P2\" e continue a luta com o seu controle. \"Tentar de novo\" (F2 ou Select) volta ao mesmo momento quantas vezes quiser, e \"Voltar ao replay\" (F4) segue a partida como foi. O adversário repete os comandos que fez na partida, sem reagir. Voltar no replay também ficou bem mais rápido. Os dois jogadores precisam desta versão.",
+ "assinatura": "966bdc49a79e264594ab2b1c449f1b18083da1d05aa759c088a11550d5b32a42293e1d96c8fb4c09f33e84ffd5f906bff7516a06727c019bc5e859e99a07970a"
 }

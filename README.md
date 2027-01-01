@@ -2,7 +2,7 @@
 
 Jogue *Naruto Shippuden: Narutimate Accel 2* online com os amigos. Não precisa de conta no GitHub.
 
-## [Baixar o Konoha Arena 0.13.0](https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.13.0.exe)
+## [Baixar o Konoha Arena 0.14.0](https://raw.githubusercontent.com/henriqsalesl-cloud/konoha-arena-regras/main/app/Instalar-SalaNaruto-0.14.0.exe)
 
 1. Clique no link acima e abra o arquivo baixado. Se aparecer "O Windows protegeu o computador", clique em *Mais informações*
    e em *Executar assim mesmo* (o instalador não tem assinatura digital).
